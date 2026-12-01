@@ -8,7 +8,7 @@
  * *foto de la ecuacion*
  *
  */
-package control;
+package control	;
 import java.util.Scanner;
 import java.lang.Math;
 

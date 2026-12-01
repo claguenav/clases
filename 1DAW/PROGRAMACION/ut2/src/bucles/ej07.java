@@ -1,5 +1,7 @@
 /**
+ * Calcula el factorial de un número entero positivo
  * 
+ *  N (ej. 5! = 5 x 4 x 3 x 2 x 1 = 120).
  */
 package bucles;
 import java.util.Scanner;
@@ -13,19 +15,26 @@ public class ej07 {
 	 * @param args
 	 */
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		Scanner sc = new Scanner(System.in);
-		System.out.println("Introduce un numero");
+		Scanner buclefor = new Scanner(System.in);
+		int num1 = 0;
+		int resultado = 1;
 		
-		int numero = sc.nextInt();
-		sc.nextLine();
-		System.out.println("resultado");
+		System.out.println("Dime un numero");
+		num1 = buclefor.nextInt();
 		
-		for (int i = 1; i <= numero; i++) {
-            System.out.println(i * 7);
-		
+		for(int i = num1; i > 0 ; i -- ) {
+			 resultado *= i;
+			
 		}
-
+		
+		System.out.println(resultado);
+	
+		
+		
+		
+		
+		
+		buclefor.close();
 	}
 
 }
