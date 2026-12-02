@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url("img/fondo.jpg");
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    height: 10%;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    padding: 1%;
+}
+
+/* Para poder dejar centrar el menu, le quito el height y juego con el padding*/
+nav {
+    background-color: black;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    border-radius: 8px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 1.5%;
+}
+
+.halloween {
+    position: fixed;
+    top: 5px;
+    right: 5px;
+    height: 100px;
+    width: 100px;
+}
+
+main {
+    height: 70%;
+}
+
+/*Si que es verdad que es mejor poner un class a cada aside, pero con pseudoelementos se puede llamar*/
+aside {
+    float: left;
+    background-color: rgb(114, 37, 216);
+    height: 100%;
+    width: 19%;
+    margin: 0.25%;
+    border-radius: 13px;
+    color: white;
+}
+
+aside:first-child {
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+/*img{
+    height: 200px;
+    width: 200px;
+}*/
+
+/* Al no tener un class, es llamar al pseuelemento, la otra formar tambien con nth-child(X) y le indicas la posicion*/
+aside:first-child img {
+    width: 50%;
+    height: 25%;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+aside:last-child img {
+    width: 100%;
+    height: 100%;
+}
+
+#acceso-clientes {
+    text-align: center;
+}
+
+#acceso-clientes p {
+    margin: 8px 0;
+}
+
+#acceso-clientes input {
+    width: 55%;
+}
+
+article {
+    float: left;
+    width: 60%;
+    margin: 0.25%;
+}
+
+.somos {
+    border: 5px dotted black;
+}
+
+.equipo {
+    border: 5px solid black;
+}
+
+section h2 {
+    text-align: center;
+}
+
+footer {
+    clear: both;
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    padding: 1%;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+footer table {
+    width: 100%;
+}
+
+/* Al primer TD le doy un 20% a los otros 2 un 40% para que guarde un poco la proporición del enunciado*/
+/*Al estar en una tabla es más complicado centrar, la clave en el display por defecto un td lleva otro especifico de tabla */
+footer tr {
+    float: left;
+    width: 40%;
+    padding-right: 1%;
+}
+
+footer tr:first-child {
+    width: 20%;
+}
+
+footer td {
+    display: block;
+}

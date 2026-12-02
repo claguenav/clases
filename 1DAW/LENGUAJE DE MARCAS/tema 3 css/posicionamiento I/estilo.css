@@ -1,0 +1,73 @@
+.marron {
+    position: absolute;
+    top: 11%;
+    left: 10%;
+    width: 80%;
+    height: 11%;
+    text-align: center;
+    background-color: burlywood;
+    border: 4px solid saddlebrown;
+    margin: 0;
+}
+
+.amarillo {
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    width: 37%;
+    height: 31%;
+    background-color: rgb(255, 255, 108);
+    border: 4px solid rgb(255, 255, 52);
+}
+
+.azul {
+    position: absolute;
+    top: 25%;
+    left: 58%;
+    width: 37%;
+    height: 31%;
+    background-color: aquamarine;
+    border: 4px solid blue;
+    text-align: right;
+}
+
+.verde {
+    position: absolute;
+    top: 45%;
+    left: 31.5%;
+    width: 37%;
+    height: 32%;
+    background-color: greenyellow;
+    border: 4px solid green;
+    text-align: center;
+    z-index: 10;
+}
+
+.rojo {
+    position: absolute;
+    top: 66%;
+    left: 5%;
+    width: 37%;
+    height: 30%;
+    background-color: pink;
+    border: 4px solid palevioletred;
+}
+
+.beige {
+    position: absolute;
+    top: 66%;
+    left: 58%;
+    width: 37%;
+    height: 30%;
+    background-color: blanchedalmond;
+    border: 4px solid brown;
+    text-align: right;
+}
+
+header {
+    text-align: center;
+}
+
+body {
+    background-color: lightgrey;
+}

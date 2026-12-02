@@ -1,0 +1,63 @@
+.header{
+    padding: 10px;
+    background-color: aquamarine;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 5px;
+    flex: 1;
+}
+
+.nav{
+    padding: 15px;
+    background-color:grey;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 10px;
+}
+a:hover{
+    color:aquamarine;
+}
+
+.principal{
+    display: flex;
+    flex: 15;
+}
+
+.publi{
+    background-color: cadetblue;
+    flex: 25%;
+    border-radius: 5px;
+    padding: 10px;
+}
+.content{
+    background-color: cyan;
+    flex: 50%;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.word{
+    color: black;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+.footer{
+    background-color: aquamarine;
+    padding: 1px;
+    flex: 1;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}

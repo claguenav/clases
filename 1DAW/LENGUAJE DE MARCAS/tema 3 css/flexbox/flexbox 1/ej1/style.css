@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Arial';
+
+}
+
+.header {
+    background-color: rgb(31, 31, 31);
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+
+.nav {
+    background-color: lightgrey;
+    display: flex;
+    height: 50px;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.nav a {
+    font-size: smaller;
+    text-decoration: none;
+    color: black;
+    margin-left: auto;
+}
+
